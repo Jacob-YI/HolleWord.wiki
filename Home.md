@@ -1,1 +1,1 @@
-Welcome to the HolleWord wiki!
+今天第一次使用github,用来管理代码挺方便，写点文字记录一下!
